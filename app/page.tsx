@@ -217,7 +217,7 @@ export default function Dashboard() {
                   <XAxis dataKey="name" axisLine={false} tickLine={false} tick={{ fill: '#9ca3af', fontSize: 11, fontWeight: 'bold' }} dy={10} />
                   <YAxis axisLine={false} tickLine={false} tick={{ fill: '#9ca3af', fontSize: 11, fontWeight: 'bold' }} dx={-10} />
                   <Tooltip cursor={{ fill: 'transparent' }} contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 20px rgba(0,0,0,0.05)' }} />
-                  <Bar dataKey="value" fill="#dbeafe" radius={[6, 6, 6, 6]} activeBar={{ fill: '#3b82f6', radius: [6,6,6,6] }}>
+                  <Bar dataKey="value" fill="#dbeafe" radius={[6, 6, 6, 6]} activeBar={{ fill: '#3b82f6' }}>
                     {currentAvgData.map((entry, index) => (
                       <Cell key={`cell-${index}`} fill={entry.name === 'Jun' || entry.name === 'W4' ? '#3b82f6' : '#bfdbfe'} />
                     ))}
